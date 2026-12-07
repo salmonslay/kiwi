@@ -750,18 +750,25 @@
   ],
   "work": [
     {
+      "company": "The Game Assembly",
+      "role": "Game Programming Educator",
+      "icon": "img/work/tga.png",
+      "period": "Full-time · Dec 2026 - Present",
+      "description": ""
+    },
+    {
       "company": "Filimundus AB",
       "role": "Lead Game Programmer",
       "icon": "img/work/filimundus.png",
       "period": "Full-time · Nov 2024 - Oct 2026",
-      "description": "At Filimundus, I specialize in game programming and tooling using Unity and C#, while contributing across multiple areas of indie game development.<ul><li>Shipped multiple new games and 150+ updates from start to finish.</li>\n            <li>Ported [BRIO World - Railway](https://play.google.com/store/apps/details?id=se.filimundus.briorailway&hl=en) from mobile to Steam & Nintendo Switch.</li>\n            <li>Shipped a custom content management system (CMS) for our streaming service [Barnvärlden](https://apps.apple.com/hu/app/barnv%C3%A4rlden/id1404247677).</li>\n            <li>Set up TeamCity for all our projects, automating building, testing and publishing of our 25+ games.</li>\n            <li>Achieved a 4,000% increase in user reviews quarter-over-quarter.</li>\n            <li>Managed our collaboration with Epic Games, being an exclusive early access partner on mobile.</li>\n            <li>Responsible for all customer emails, handling roughly 400 support cases per quarter.</li>\n            <li>Held collaborations with Stockholm University to introduce game students to level design.</li></ul>"
+      "description": "At Filimundus, I specialized in game programming and tooling using Unity and C#, while contributing across multiple areas of indie game development.<ul><li>Shipped multiple new games and 150+ updates from start to finish.</li>\n            <li>Ported [BRIO World - Railway](https://play.google.com/store/apps/details?id=se.filimundus.briorailway&hl=en) from mobile to Steam & Nintendo Switch.</li>\n            <li>Shipped a custom content management system (CMS) for our streaming service [Barnvärlden](https://apps.apple.com/hu/app/barnv%C3%A4rlden/id1404247677).</li>\n            <li>Set up TeamCity for all our projects, automating building, testing and publishing of our 25+ games.</li>\n            <li>Achieved a 4,000% increase in user reviews quarter-over-quarter.</li>\n            <li>Managed our collaboration with Epic Games, being an exclusive early access partner on mobile.</li>\n            <li>Responsible for all customer emails, handling roughly 400 support cases per quarter.</li>\n            <li>Held collaborations with Stockholm University to introduce game students to level design.</li></ul>"
     },
     {
       "company": "Stockholm University",
       "role": "Teaching Assistant",
       "icon": "img/work/su.webp",
       "period": "Part-time · Jan 2024 - Apr 2024",
-      "description": "At Stockholm University, I assisted students with Git, C#, and augmented reality (AR) development in Unity, with a focus on accessibility. Their goal was to build an AR application that helps people with disabilities solve a specific problem. I supported students with coding, provided feedback on their projects, and gave presentations and talks on relevant topics."
+      "description": "At Stockholm University, I assisted students with Git, C#, and augmented reality (AR) development in Unity, with a focus on accessibility. I supported students with coding, provided feedback on their projects, and gave presentations and talks on relevant topics."
     },
     {
       "company": "Appen",

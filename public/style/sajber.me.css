@@ -8,6 +8,10 @@
     justify-items: center;
     padding: 0 20px 100px 20px;
   }
+  ol.gallery#work-gallery li.gallery-item {
+    width: 95%;
+    max-width: 95%;
+  }
   ol.gallery li.gallery-item {
     background: #fdf7f8;
     border-radius: 15px;

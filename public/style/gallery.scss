@@ -7,7 +7,10 @@
     list-style: none;
     justify-items: center;
     padding: 0 20px 100px 20px; // 100 to add some spacing under everything
-
+    &#work-gallery li.gallery-item {
+      width: 95%;
+      max-width: 95%;
+    }
     li.gallery-item {
       background: $foreground-color;
       border-radius: 15px;
@@ -15,6 +18,7 @@
       -webkit-transition: all 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
       transition: all 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
       max-width: 300px;
+
 
       &:after {
         box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
