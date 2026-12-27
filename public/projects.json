@@ -751,6 +751,7 @@
   "work": [
     {
       "company": "The Game Assembly",
+      "link": "https://thegameassembly.com/se/",
       "role": "Game Programming Educator",
       "icon": "img/work/tga.png",
       "period": "Full-time · Dec 2026 - Present",
@@ -758,6 +759,7 @@
     },
     {
       "company": "Filimundus AB",
+      "link": "https://filimundus.se/",
       "role": "Lead Game Programmer",
       "icon": "img/work/filimundus.png",
       "period": "Full-time · Nov 2024 - Oct 2026",
@@ -765,6 +767,7 @@
     },
     {
       "company": "Stockholm University",
+      "link": "https://www.su.se/",
       "role": "Teaching Assistant",
       "icon": "img/work/su.webp",
       "period": "Part-time · Jan 2024 - Apr 2024",
@@ -772,6 +775,7 @@
     },
     {
       "company": "Appen",
+      "link": "https://appen.com/",
       "role": "Contractor",
       "icon": "img/work/appen.jpg",
       "period": "Contract · Jul 2019 - Feb 2024",
@@ -779,10 +783,19 @@
     },
     {
       "company": "Drottning Blankas Gymnasieskola",
+        "link": "https://drottningblanka.se/",
       "role": "Student Ambassador",
       "icon": "img/work/dbg.jpg",
       "period": "Aug 2019 - Nov 2021",
       "description": "Represented the school at open houses and Gymnasiemässan, participated in live streams, and held talks for incoming students."
+    },
+    {
+      "company": "Jodel",
+      "link": "https://jodel.com/",
+      "role": "Market & Community Coordinator",
+      "icon": "img/work/jodel.jpg",
+      "period": "Jun 2018 - Jul 2021",
+      "description": "Work related to the Swedish market; held events, did translations, content moderation, quality assurance, QnAs and such."
     }
   ]
 }

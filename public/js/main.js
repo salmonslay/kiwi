@@ -102,7 +102,7 @@ function loadWork() {
             .replace(/[^a-zA-Z0-9\-]/g, "")
             .toLowerCase();
 
-        let iconHtml = job.icon ? `<img class="job-icon" src="${job.icon}" alt="">` : "";
+        let iconHtml = job.icon ? `<a href="${job.link}"><img class="job-icon" src="${job.icon}" alt="${job.company}"></a>` : "";
 
         let jobHtml =
             `
